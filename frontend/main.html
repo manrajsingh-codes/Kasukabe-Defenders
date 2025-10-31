@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kazukabe Defender 🏎</title>
+
+  <!-- FONTS -->
+  <link rel="stylesheet" href="k.css" />
+  <link rel="stylesheet" href="fonts/Super Kindly.ttf">
+</head>
+<body>
+
+  <!-- 🚀 LOADING SCREEN -->
+  <div class="loading-screen" id="loading">
+    <div class="shinchan">
+      <img src="images/images-removebg-preview.png" height="200" alt="Shinchan" />
+      <h2>Loading Kazukabe Defender...</h2>
+    </div>
+  </div>
+
+  <!-- ========================== -->
+  <!-- 🌐 MAIN CONTENT -->
+  <!-- ========================== -->
+  <div class="main-content hidden" id="main">
+
+    <header>
+      <pre><h1 style="font-family: 'BleedingCowboys', cursive;">K a z u k a b e  D e f e n d e r</h1></pre>
+      <pre style="font-family: 'Matcha Vibes', cursive;" class="tagline"><b>“Fast as Formula-1             Smart as Shinchan!” </b></pre>
+    </header>
+
+    <!-- 🧾 RECENT TRANSACTIONS -->
+    <div class="recent-tx">
+      <h3>🧾 Recent Transactions</h3>
+      <table>
+        <thead>
+          <tr><th>Tx Hash</th><th>From</th><th>To</th><th>Value (ETH)</th><th>Status</th></tr>
+        </thead>
+        <tbody id="txTable">
+          <tr><td colspan="5">Waiting for data...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <br>
+
+    <!-- 🛠️ PHASE I: SMART CONTRACT HARDENING -->
+    <section id="auditPhase" class="section">
+      <h2>🛠️ Phase I – Smart Contract Hardening</h2>
+      <p>
+        Our contract was audited using <strong>SecureDApp's Audit Express</strong>.
+        Below are the results before and after hardening:
+      </p>
+
+      <div class="audit-report">
+        <div class="audit-card">
+          <h3>Initial Audit Report</h3>
+          <img src="images/hhhh-removebg-preview.png" alt="Initial Audit" />
+          <p class="score">Score: 53.2% (High Risk)</p>
+        </div>
+
+        <div class="audit-card">
+          <h3>Final Audit Report</h3>
+          <img src="images/hhhh-removebg-preview.png" alt="Final Audit" />
+          <p class="score highlight">Score: 82% (A Secured)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🧭 NAVIGATION -->
+    <nav>
+      <button class="nav-btn active" id="homeBtn">🏠 Dashboard</button>
+      
+      <!-- 🔍 Scan Transaction -->
+       <button class="nav-btn" id="scanBtn">🔍 Scan Transaction</button>
+<div id="scanTxPopup" class="custom-popup">
+  <div class="popup-container">
+    <div class="popup-header">
+      <span>🔍 Scan Transaction</span>
+      <div class="close-box" onclick="closePopup('scanTxPopup')">✖</div>
+    </div>
+    <div class="popup-body">
+      <p class="popup-item">📁 Upload or paste transaction details to scan for vulnerabilities.</p>
+      <input type="file" id="txUpload" accept=".json,.txt">
+      <textarea id="txText" placeholder="Paste transaction hash or JSON here..."></textarea>
+      <button id="scanStart" class="btn yellow">Start Scan</button>
+      <div id="scanResults" class="popup-item">Awaiting input...</div>
+    </div>
+  </div>
+</div>
+
+      <button class="nav-btn" id="realtimeBtn">⚡ Real-Time Alerts</button>
+      <div id="realtimePopup" class="custom-popup">
+  <div class="popup-container">
+    <div class="popup-header">
+      <span>⚡ Real-Time Blockchain Alerts</span>
+      <div class="close-box" onclick="closePopup('realtimePopup')">✖</div>
+    </div>
+    <div class="popup-body" id="alertFeedBox">
+      <div class="popup-item">⏳ Waiting for incoming transactions...</div>
+    </div>
+  </div>
+</div>
+
+      <button class="nav-btn" id="reportBtn">📊 Analytics</button>
+      <div id="analyticsPopup" class="custom-popup">
+  <div class="popup-container">
+    <div class="popup-header">
+      <span>📊 Analytics Dashboard</span>
+      <div class="close-box" onclick="closePopup('analyticsPopup')">✖</div>
+    </div>
+    <div class="popup-body">
+      <div class="popup-item">🏁 Total Transactions Monitored: <strong>145</strong></div>
+      <div class="popup-item">⚙️ Threats Detected: <strong>12</strong></div>
+      <div class="popup-item">🧠 Smart Contract Hardening Score: <strong>82%</strong></div>
+      <div class="popup-item">💰 Value Secured: <strong>340 ETH</strong></div>
+      <div class="popup-item">📈 Detection Accuracy: <strong>96.4%</strong></div>
+    </div>
+  </div>
+</div>
+    </nav>
+
+    <!-- ========================== -->
+    <!-- 🛡️ DASHBOARD -->
+    <!-- ========================== -->
+    <section class="dashboard" id="dashboard">
+
+      <!-- LIVE CRYPTO PRICES -->
+      <div class="live-rates">
+        <h3>💱 Live Crypto Prices</h3>
+        <div id="cryptoRates" class="crypto-rates">
+          <div class="coin" id="btc">
+            <img src="images/bitcoin'.jpg" alt="BTC" />
+            <p><strong>BTC:</strong> <span class="price">Loading...</span></p>
+          </div>
+          <div class="coin" id="eth">
+            <img src="images/etherium.jpg" alt="ETH" />
+            <p><strong>ETH:</strong> <span class="price">Loading...</span></p>
+          </div>
+          <div class="coin" id="sol">
+            <img src="https://cryptologos.cc/logos/solana-sol-logo.png" alt="SOL" />
+            <p><strong>SOL:</strong> <span class="price">Loading...</span></p>
+          </div>
+        </div>
+      </div>
+
+      <br>
+      <h2>🛡 Live Transaction Monitor</h2>
+      <br>
+
+      <!-- 🧩 MAIN DASHBOARD BUTTONS -->
+      <div class="dashboard-controls">
+        <button class="btn red" id="threatBtn">🚨 Detect Threat</button>
+        <button class="btn yellow" id="bugBtn">🪲 Show Bug</button>
+        <button class="btn green" id="safeBtn">✅ Mark Safe</button>
+      </div>
+
+      <!-- 🚨 Threat Detection Popup -->
+      <div id="detectThreatPopup" class="custom-popup">
+        <div class="popup-container">
+          <div class="popup-header">
+            <span>🚨 Threat Detection</span>
+            <div class="close-box" onclick="closePopup('detectThreatPopup')">✖</div>
+          </div>
+          <div class="popup-body">
+            <div class="popup-item">⚡ Possible Sandwich Attack detected in Tx #0x9C77</div>
+            <div class="popup-item">💣 Suspicious contract interaction in mempool</div>
+            <div class="popup-item">🚧 Unusual gas spike during swap</div>
+            <div class="popup-item">🧠 Possible MEV front-run pattern found</div>
+            <div class="popup-item">🔐 Recommended: Delay broadcast by 5s</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🧠 Smart Bug Popup -->
+      <div id="smartBugPopup" class="custom-popup">
+        <div class="popup-container">
+          <div class="popup-header">
+            <span>🧠 Smart Bug Report</span>
+            <div class="close-box" onclick="closePopup('smartBugPopup')">✖</div>
+          </div>
+          <div class="popup-body">
+            <div class="popup-item">🪲 Gas mismatch found in liquidity contract.</div>
+            <div class="popup-item">⚙️ Unused variable detected in TokenMint()</div>
+            <div class="popup-item">🔥 Reentrancy vulnerability fixed in function swapETH()</div>
+            <div class="popup-item">🧩 Optimization added to reduce gas cost by 18%</div>
+            <div class="popup-item">🛠 Audit log updated successfully.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ Mark Safe Popup -->
+      <div id="markSafePopup" class="custom-popup">
+        <div class="popup-container">
+          <div class="popup-header">
+            <span>✅ Marked Safe</span>
+            <div class="close-box" onclick="closePopup('markSafePopup')">✖</div>
+          </div>
+          <div class="popup-body">
+            <div class="popup-item">🛡 Transaction verified successfully.</div>
+            <div class="popup-item">💚 No MEV or gas anomalies detected.</div>
+            <div class="popup-item">⚙️ Smart Contract signature valid.</div>
+            <div class="popup-item">🏁 Transaction broadcasted securely.</div>
+            <div class="popup-item">✨ Status: SAFE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔔 ALERT FEED -->
+      <div class="alert-feed" id="alertFeed">
+        <p class="placeholder">Waiting for blockchain activity...</p>
+      </div>
+    </section>
+
+    <!-- ========================== -->
+    <!-- 🏁 PHASE II: SIMULATION -->
+    <!-- ========================== -->
+    <section id="simulationSection" class="section">
+      <h2>🏁 Phase II – Front-Running Attack Simulation</h2>
+      <p>Test how your transaction performs against MEV bots in a simulated F1-style environment.</p>
+
+      <div class="simulation-box">
+        <input type="number" id="simAmount" placeholder="Enter transaction value (ETH)" />
+        <button id="runSimulation">Simulate Transaction</button>
+        <div id="simResult" class="result-box">Awaiting input...</div>
+      </div>
+    </section>
+
+    <!-- 🧠 Formula-1 Use Case -->
+    <section id="f1UseCase" class="section">
+      <h2>🏎️ Formula-1 x DeFi Integration</h2>
+      <p>
+        This system can protect <strong>Formula-1 blockchain-based assets</strong> like
+        sponsorship smart contracts, NFT fan rewards, and team wallets from MEV attacks.
+      </p>
+      <p>
+        Think of it as the <em>Pit Stop Crew for DeFi</em> — ensuring every transaction
+        crosses the finish line securely.
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2025 Kazukabe Labs | Powered by Web3 • Shinchan-Style 💥</p>
+    </footer>
+  </div>
+
+  <!-- ========================== -->
+  <!-- POPUPS & ALERTS SECTION -->
+  <!-- ========================== -->
+  <div id="scanPopup" class="popup-overlay">
+    <div class="popup-box scan-theme">
+      <h2>🏎 Scan Transaction</h2>
+      <p>Upload a transaction file or paste transaction link below:</p>
+
+      <input type="file" id="txFile" accept=".json" />
+      <input type="text" id="txLink" placeholder="Paste transaction link or hash" />
+
+      <div class="popup-actions">
+        <button id="startScan">Start Scan</button>
+        <button id="cancelPopup">Cancel</button>
+      </div>
+
+      <div id="scanResult" class="scan-result"></div>
+    </div>
+  </div>
+
+  <audio id="f1Sound" src="images/f1 sound.mp3" preload="auto"></audio>
+
+  <!-- SOCKET.IO + SCRIPT -->
+  <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+  <script src="d.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>
